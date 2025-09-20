@@ -1,0 +1,5 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/Users/laura/RiderProjects/ShootingGallery/Content/crosshairs.png","/Users/laura/RiderProjects/ShootingGallery/Content/bin/DesktopGL/Content/crosshairs.xnb","TextureProcessor","Texture2DContent",1892,10085,0.335594
+"/Users/laura/RiderProjects/ShootingGallery/Content/galleryFont.spritefont","/Users/laura/RiderProjects/ShootingGallery/Content/bin/DesktopGL/Content/galleryFont.xnb","FontDescriptionProcessor","SpriteFontContent",2065,70681,0.117263
+"/Users/laura/RiderProjects/ShootingGallery/Content/sky.png","/Users/laura/RiderProjects/ShootingGallery/Content/bin/DesktopGL/Content/sky.xnb","TextureProcessor","Texture2DContent",1079607,9216085,0.083771
+"/Users/laura/RiderProjects/ShootingGallery/Content/target.png","/Users/laura/RiderProjects/ShootingGallery/Content/bin/DesktopGL/Content/target.xnb","TextureProcessor","Texture2DContent",3395,32485,0.001157
